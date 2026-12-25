@@ -1,45 +1,35 @@
-# Rafay - Personal Portfolio
+# Rafay | Engineering Portfolio
 
-A modern, interactive portfolio showcasing my work as a Full Stack Developer and Machine Learning Engineer. The design for this portfolio was created using Figma, and it is built to be highly responsive, performant, and visually striking.
+Personal engineering portfolio showcasing full-stack platforms, reproducible MLOps pipelines, and containerized cloud inference services.
 
-## Features
+## Architecture & Stack
 
-- Interactive 3D SVG Character: A custom-built, purely mathematical SVG illustration that actively tracks the user's cursor across the screen.
-- Cinematic Loading Screen: A custom pre-loader featuring a pitch-black background with pulsing typography and an animated curtain reveal.
-- Scroll-Reveal Animations: Lightweight, native IntersectionObserver-driven fade-up animations and staggered cascades.
-- Premium Dark Aesthetic: Space-themed interface built using pure CSS, Tailwind, and custom cubic-bezier transitions.
-- Highly Performant: Built natively in React and Vite without the bloat of heavy third-party animation libraries.
+- **Framework:** React 18, TypeScript, Vite 6
+- **Styling:** Tailwind CSS v4 with flat matte light/dark theme tokens and restrained emerald accent (`src/styles/theme.css`)
+- **Typography:** Manrope & IBM Plex Mono mapped to a named type scale
+- **Icons:** `@phosphor-icons/react`
+- **Structure:**
+  - `src/data/portfolio.ts`: Typed project inventory, inline architecture pipelines, case-study benchmark/latency tables, 18-tool core stack, and education profile
+  - `src/hooks/useTheme.ts`: Persisted dark/light theme hook synced with `prefers-color-scheme`
+  - `src/components/`: Modular section components (`Navbar`, `Hero`, `Projects`, `ProjectDrawer`, `TechStack`, `About`, `Contact`, `Footer`, `Reveal`, `NotFound`)
 
-## Technology Stack
+## Local Development
 
-- React
-- Vite
-- TypeScript
-- Tailwind CSS
+```bash
+npm install
+npm run dev
+```
 
-## Running Locally
+## Verification & Production Build
 
-To run this project locally on your machine:
+```bash
+npm run typecheck
+npm run build
+```
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/ProgrammingWithRafay/Portfolio.git
-   cd Portfolio
-   ```
+## Contact
 
-2. Install the dependencies:
-   ```bash
-   npm install
-   ```
-
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
-
-## Connect With Me
-
-- Name: Syed Muhammad Rafay Ali
-- Email: rafayalishah74@gmail.com
-- GitHub: https://github.com/ProgrammingWithRafay
-- LinkedIn: https://www.linkedin.com/in/syed-muhammad-rafay-ali-b78b5937a/
+- **Name:** Syed Muhammad Rafay Ali
+- **Email:** rafayalishah74@gmail.com
+- **GitHub:** https://github.com/ProgrammingWithRafay
+- **LinkedIn:** https://www.linkedin.com/in/syed-muhammad-rafay-ali-b78b5937a/

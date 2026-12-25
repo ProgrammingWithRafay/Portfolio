@@ -1,2 +1,1 @@
-/* Fonts are loaded via <link> tags in index.html for parallel downloading */
-/* (moved from CSS @import to avoid sequential waterfall) */
+/* Manrope and IBM Plex Mono are loaded in parallel via <link> tags in index.html. */

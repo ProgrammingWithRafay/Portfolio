@@ -30,3 +30,16 @@ dist-ssr/
 .env.development.local
 .env.test.local
 .env.production.local
+
+# AI agent skills & local tooling
+.agents/
+design-system/
+__pycache__/
+*.py[cod]
+
+# Environment & OS files
+.env
+.env.local
+.env.*.local
+Thumbs.db
+.DS_Store

@@ -1,30 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rafay | Full-Stack &amp; MLOps</title>
+    <meta
+      name="description"
+      content="Portfolio of Rafay Ali, Computer Science graduate from FAST-NUCES building full-stack web platforms, automated ML training pipelines, and containerized cloud inference services."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
-  <!DOCTYPE html>
-  <html lang="en">
-    <head>
-      
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Rafay's Portfolio</title>
-      <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%230f172a%22/><text x=%2250%22 y=%2272%22 font-family=%22sans-serif%22 font-size=%2265%22 font-weight=%22bold%22 fill=%22%2338bdf8%22 text-anchor=%22middle%22>R</text></svg>">
-      <meta name="description" content="Showcase your skills with an interactive portfolio featuring a 3D animated character whose eyes follow your cursor, engaging potential employers." />
-      <meta name="robots" content="noindex, nofollow" />
+    <!-- Open Graph & Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Rafay" />
+    <meta property="og:title" content="Rafay | Full-Stack &amp; MLOps" />
+    <meta
+      property="og:description"
+      content="Portfolio of Rafay Ali: full-stack systems, reproducible MLOps pipelines, and containerized cloud inference services."
+    />
+    <meta property="og:image" content="/favicon.svg" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Rafay | Full-Stack &amp; MLOps" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Rafay Ali: full-stack systems, reproducible MLOps pipelines, and containerized cloud inference services."
+    />
 
-      <!-- Preconnect to Google Fonts for faster font loading -->
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-      <!-- Load fonts via link tag (parallel) instead of CSS @import (sequential waterfall) -->
-      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&display=swap" />
+    <!-- Prevent dark/light theme flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("rafay-theme");
+          var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var theme = stored === "light" || stored === "dark" ? stored : (prefersDark ? "dark" : "light");
+          if (theme === "dark") {
+            document.documentElement.classList.add("dark");
+          } else {
+            document.documentElement.classList.remove("dark");
+          }
+        } catch (e) {
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
 
-      <style>html, body { height: 100%; margin: 0; } #root { height: 100%; }</style>
-      
-    </head>
-
-    <body>
-      
-      <div id="root"></div>
-      <script type="module" src="/src/main.tsx"></script>
-      
-    </body>
-  </html>
-  
+    <!-- Google Fonts: Manrope (400-700) & IBM Plex Mono (400-500), zero italics, zero 900 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
