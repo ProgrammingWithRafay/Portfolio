@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { About } from "@/components/About";
 import { Contact } from "@/components/Contact";
+import { Experience } from "@/components/Experience";
 import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
 import { Navbar } from "@/components/Navbar";
@@ -49,6 +50,7 @@ export default function App() {
         <main id="main-content">
           <Hero />
           <Projects />
+          <Experience />
           <TechStack />
           <About />
           <Contact />

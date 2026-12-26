@@ -22,7 +22,7 @@ src/
   app/App.tsx
   assets/rafay.jpg
   components/
-    About.tsx, Contact.tsx, Footer.tsx, Hero.tsx, Navbar.tsx,
+    About.tsx, Contact.tsx, Experience.tsx, Footer.tsx, Hero.tsx, Navbar.tsx,
     NotFound.tsx, ProjectDrawer.tsx, Projects.tsx, Reveal.tsx, TechStack.tsx
   data/portfolio.ts
   hooks/useTheme.ts

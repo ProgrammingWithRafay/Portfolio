@@ -93,6 +93,15 @@ export interface EducationItem {
   note: string;
 }
 
+export interface ExperienceItem {
+  role: string;
+  company: string;
+  dates: string;
+  intro: string;
+  bullets: string[];
+  tech: string[];
+}
+
 
 export const PROPVAL_REPO_URL = "https://github.com/ProgrammingWithRafay/propval-mlops";
 
@@ -113,6 +122,7 @@ export const PROFILE = {
 
 export const NAV_ITEMS = [
   { id: "work", label: "Work", href: "#work" },
+  { id: "experience", label: "Experience", href: "#experience" },
   { id: "stack", label: "Stack", href: "#stack" },
   { id: "about", label: "About", href: "#about" },
   { id: "contact", label: "Contact", href: "#contact" },
@@ -555,6 +565,21 @@ export const CASE_STUDIES: Record<CaseStudyId, ProjectCaseStudy> = {
     ],
   },
 };
+
+export const EXPERIENCE: ExperienceItem[] = [
+  {
+    role: "Frontend Developer Intern",
+    company: "DevZyx (Private) Limited",
+    dates: "Aug 2026 to Sep 2026, Remote",
+    intro: "Worked on Planora, an AI-powered event management platform.",
+    bullets: [
+      "Built authentication screens and role-based dashboards for six user roles.",
+      "Developed event creation, listing and detail screens on Supabase REST APIs with row-level security.",
+      "Connected an AI budget estimate feature to the prediction service through a Supabase Edge Function, working with backend and AI teams on shared API contracts.",
+    ],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase"],
+  },
+];
 
 export const STACK_GROUPS: StackGroup[] = [
   {
